@@ -1,0 +1,9 @@
+def run_tests():
+    for test in [test_start, test_alerts, test_thread_safety,
+                 test_stop, test_empty_catalog]:
+        started = time.monotonic()
+        test()
+        elapsed = time.monotonic() - started
+        print(f'[OK] {test.__name__} - {elapsed:.6f} s')
+
+    print('Wszystkie testy wątku roboczego zaliczone.')
