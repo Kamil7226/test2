@@ -1,0 +1,13 @@
+Kamil Kapustka
+- Odpowiedzialność za moduły main.py, worker.py oraz część pipeline.py.
+- Implementacja dwóch producentów symulujących platformy VOD.
+- Obsługa wspólnej kolejki z ograniczeniem do 20 elementów.
+- Integracja mechanizmu współbieżności z menu głównym.
+- Wyświetlanie powiadomień oraz statystyk przetwarzania ocen.
+Oliwier Skubida
+- Odpowiedzialność za moduły database.py, test_pipeline.py oraz część pipeline.py.
+- Implementacja konsumenta RatingUpdater.
+- Sprawdzanie poprawności ocen i obsługa błędów.
+- Zapisywanie ocen paczkami do bazy SQLite oraz obliczanie średniej.
+- Implementacja mechanizmu wartownika _STOP i bezpiecznego zamykania wątków.
+- Przygotowanie testów automatycznych.
